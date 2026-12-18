@@ -1,0 +1,10 @@
+{
+  "id": "f2a4be8f-2b5c-44a7-bcc9-6773870921be",
+  "path": "/p/rin/",
+  "name": "Xeu",
+  "message": "这个是正在开发的 next 版本，还没有发布，且与旧版本部署不兼容（迁移需要导出数据后再导入），且目前代码还没稳定，不建议直接升级，想体验的话可以参照文档新 fork 个仓库体验下",
+  "createdAt": "2026-12-18T02:38:50.556Z",
+  "parentId": "ad334a1c-8c51-424c-903e-ad8c6aec7c97",
+  "emailEncrypted": "v1.oPa7O27Yt5-XJ3V5.LqaITlgiG_zr0oSzGfm3zkE.116nTGAwqKAE9pqw6GxofQ",
+  "emailHash": "b511564cc1d75a74c626ae17b5425fa0faa04efb8bd98f32c5df880a1f16ccc1"
+}
